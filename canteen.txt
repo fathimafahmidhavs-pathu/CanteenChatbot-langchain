@@ -1,0 +1,69 @@
+CREATE DATABASE IF NOT EXISTS Canteen;
+USE Canteen;
+
+DROP TABLE IF EXISTS menu;
+
+CREATE TABLE menu (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    item_name VARCHAR(100),
+    category VARCHAR(30),
+    price INT,
+    serving_time VARCHAR(30),
+    available_days VARCHAR(50)
+);
+
+INSERT INTO menu (item_name, category, price, serving_time, available_days) VALUES
+-- Breakfast
+('Puttu with Kadala Curry', 'Breakfast', 40, '7:30 AM - 10:30 AM', 'Monday to Saturday'),
+('Appam with Vegetable Stew', 'Breakfast', 45, '7:30 AM - 10:30 AM', 'Monday to Saturday'),
+('Appam with Kadala Curry', 'Breakfast', 45, '7:30 AM - 10:30 AM', 'Monday to Saturday'),
+('Idli (2 pieces) with Sambar and Chutney', 'Breakfast', 30, '7:30 AM - 10:30 AM', 'Monday to Saturday'),
+('Masala Dosa', 'Breakfast', 45, '7:30 AM - 10:30 AM', 'Monday to Saturday'),
+('Plain Dosa', 'Breakfast', 30, '7:30 AM - 10:30 AM', 'Monday to Saturday'),
+('Idiyappam with Vegetable Kurma', 'Breakfast', 45, '7:30 AM - 10:30 AM', 'Monday to Saturday'),
+('Upma', 'Breakfast', 25, '7:30 AM - 10:30 AM', 'Monday to Saturday'),
+('Poori with Potato Masala', 'Breakfast', 40, '7:30 AM - 10:30 AM', 'Monday to Saturday'),
+
+-- Lunch
+('Kerala Meals', 'Lunch', 70, '12:00 PM - 2:30 PM', 'Monday to Saturday'),
+('Special Meals with Payasam', 'Lunch', 100, '12:00 PM - 2:30 PM', 'Monday to Saturday'),
+('Vegetable Biriyani', 'Lunch', 80, '12:00 PM - 2:30 PM', 'Monday to Saturday'),
+('Paneer Biriyani', 'Lunch', 110, '12:00 PM - 2:30 PM', 'Monday to Saturday'),
+('Mushroom Biriyani', 'Lunch', 100, '12:00 PM - 2:30 PM', 'Wednesday and Friday'),
+('Ghee Rice with Paneer Butter Masala', 'Lunch', 110, '12:00 PM - 2:30 PM', 'Monday to Saturday'),
+('Chapathi (2 pieces) with Vegetable Kurma', 'Lunch', 40, '12:00 PM - 2:30 PM', 'Monday to Saturday'),
+
+-- Lunch extras
+('Gobi Fry', 'Lunch Extra', 40, '12:00 PM - 2:30 PM', 'Monday to Saturday'),
+('Paneer Fry', 'Lunch Extra', 50, '12:00 PM - 2:30 PM', 'Monday to Saturday'),
+('Extra Curd', 'Lunch Extra', 15, '12:00 PM - 2:30 PM', 'Monday to Saturday'),
+('Extra Papadam', 'Lunch Extra', 5, '12:00 PM - 2:30 PM', 'Monday to Saturday'),
+
+-- Evening snacks
+('Parippu Vada', 'Evening Snack', 10, '3:30 PM - 6:00 PM', 'Monday to Saturday'),
+('Uzhunnu Vada', 'Evening Snack', 12, '3:30 PM - 6:00 PM', 'Monday to Saturday'),
+('Pazham Pori', 'Evening Snack', 15, '3:30 PM - 6:00 PM', 'Monday to Saturday'),
+('Samosa', 'Evening Snack', 15, '3:30 PM - 6:00 PM', 'Monday to Saturday'),
+('Veg Puffs', 'Evening Snack', 20, '3:30 PM - 6:00 PM', 'Monday to Saturday'),
+('Paneer Puffs', 'Evening Snack', 30, '3:30 PM - 6:00 PM', 'Monday to Saturday'),
+('Mushroom Puffs', 'Evening Snack', 30, '3:30 PM - 6:00 PM', 'Monday to Saturday'),
+('Unniyappam (5 pieces)', 'Evening Snack', 25, '3:30 PM - 6:00 PM', 'Monday to Saturday'),
+('Veg Sandwich', 'Evening Snack', 35, '3:30 PM - 6:00 PM', 'Monday to Saturday'),
+('Veg Cutlet', 'Evening Snack', 20, '3:30 PM - 6:00 PM', 'Monday to Saturday'),
+
+-- Beverages
+('Tea', 'Beverage', 12, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Coffee', 'Beverage', 15, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Black Tea', 'Beverage', 10, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Lemon Tea', 'Beverage', 15, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Boost or Horlicks', 'Beverage', 25, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Fresh Lime Juice', 'Beverage', 25, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Lime Soda', 'Beverage', 30, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Mango Juice', 'Beverage', 40, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Watermelon Juice', 'Beverage', 35, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Pineapple Juice', 'Beverage', 40, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Sharjah Shake', 'Beverage', 60, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Cold Coffee', 'Beverage', 50, '7:30 AM - 6:00 PM', 'Monday to Saturday'),
+('Bottled Water (1 litre)', 'Beverage', 20, '7:30 AM - 6:00 PM', 'Monday to Saturday');
+
+SELECT COUNT(*) AS total_items FROM menu;
